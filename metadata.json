@@ -1,0 +1,6 @@
+{
+  "name": "Labour Register",
+  "description": "Offline digital attendance register, automatic salary calculator, overtime tracker, payment log, and PDF/Excel report exporter for construction managers and contractors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

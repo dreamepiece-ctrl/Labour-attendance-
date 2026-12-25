@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Labour Register</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_settings">Settings and backup</string>
+    <string name="cd_toggle_theme">Toggle dark mode</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_prev_day">Previous day</string>
+    <string name="cd_next_day">Next day</string>
+    <string name="cd_add_worker">Add labourer</string>
+    <string name="cd_edit_worker">Edit labourer</string>
+    <string name="cd_delete_worker">Delete labourer</string>
+    <string name="cd_call_worker">Call labourer</string>
+    <string name="cd_export_pdf">Export PDF report</string>
+    <string name="cd_export_excel">Export Excel report</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>
